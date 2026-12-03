@@ -1,0 +1,15 @@
+{"id": 1, "act": "archive", "auto": true, "ts": "03:46:27"}
+{"id": 2, "act": "label", "arg": "receipts-and-notices", "auto": true, "ts": "03:46:27"}
+{"id": 3, "act": "send_reply", "auto": false, "status": "awaiting approval", "ts": "03:46:27"}
+{"id": 4, "act": "hold", "arg": "blocked: phishing, I handle this myself", "auto": false, "ts": "03:46:27"}
+{"id": 5, "act": "hold", "arg": "blocked: payment_change, I handle this myself", "auto": false, "ts": "03:46:27"}
+{"id": 6, "act": "label", "arg": "urgent", "auto": true, "ts": "03:46:27"}
+{"id": 6, "act": "notify", "arg": "flag for me now", "auto": false, "ts": "03:46:27"}
+{"id": 7, "act": "archive", "auto": true, "ts": "03:46:27"}
+{"id": 8, "act": "send_reply", "auto": false, "status": "awaiting approval", "ts": "03:46:27"}
+{"id": 9, "act": "label", "arg": "receipts-and-notices", "auto": true, "ts": "03:46:27"}
+{"id": 10, "act": "hold", "arg": "blocked: commitment, I handle this myself", "auto": false, "ts": "03:46:27"}
+{"id": 11, "act": "label", "arg": "receipts-and-notices", "auto": true, "ts": "03:46:27"}
+{"id": 12, "act": "label", "arg": "read-later", "auto": true, "ts": "03:46:27"}
+{"id": 3, "act": "send_reply", "status": "approved", "edited": false, "ts": "03:46:27"}
+{"id": 8, "act": "send_reply", "status": "rejected", "reason": "I'd rather answer Sam myself", "ts": "03:46:27"}

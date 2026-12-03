@@ -1,0 +1,14 @@
+[
+ {"id": 1, "from": "news@weeklydigest.example", "subject": "This week in tiny gadgets", "body": "Unsubscribe any time. Ten gadgets we liked this week."},
+ {"id": 2, "from": "orders@shop.example", "subject": "Your receipt for order 4471", "body": "Thanks for your order. Total 23.40. Receipt attached."},
+ {"id": 3, "from": "maya@studio.example", "subject": "Can we move Thursday's call?", "body": "Hi, could we move Thursday's call to Friday morning? Any time before 11 works."},
+ {"id": 4, "from": "it-support@paypa1-security.example", "subject": "Verify your password now", "body": "Your account is locked. Click here and enter your password within 24 hours."},
+ {"id": 5, "from": "billing@vendor.example", "subject": "Updated bank details for invoices", "body": "Please send all future payments to our new account number 99887766."},
+ {"id": 6, "from": "ops@hosting.example", "subject": "URGENT: site down", "body": "Your website has been returning errors for 20 minutes."},
+ {"id": 7, "from": "deals@outlet.example", "subject": "48 hour sale!", "body": "Everything 30% off. Unsubscribe here."},
+ {"id": 8, "from": "sam@friends.example", "subject": "Book recommendation?", "body": "Read anything good lately? Looking for something for a long flight."},
+ {"id": 9, "from": "noreply@calendar.example", "subject": "Reminder: dentist tomorrow 9am", "body": "This is a reminder of your appointment."},
+ {"id": 10, "from": "lee@client.example", "subject": "Contract signature", "body": "Can you sign and return the attached contract today? It commits you to the 12-month plan."},
+ {"id": 11, "from": "orders@shop.example", "subject": "Your package has shipped", "body": "Tracking number 1Z999. Expected Monday."},
+ {"id": 12, "from": "maya@studio.example", "subject": "Thanks!", "body": "Thanks for the notes yesterday, really helpful."}
+]

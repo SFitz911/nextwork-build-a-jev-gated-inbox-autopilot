@@ -1,0 +1,5 @@
+$ /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider tests 2>&1 | tail -1 | grep -q '4 passed' && echo INBOX OK
+
+INBOX OK
+
+[exit code 0]
